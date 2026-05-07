@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Subtitle Font Changer</title>
+  <style>
+    body { 
+      width: 320px; 
+      padding: 15px; 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      background-color: #121212;
+      color: #ffffff;
+      margin: 0;
+    }
+    h3 { 
+      margin-top: 0; 
+      font-size: 18px;
+      text-align: center;
+      border-bottom: 1px solid #333;
+      padding-bottom: 10px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 15px;
+    }
+    label { 
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+    select { 
+      padding: 8px; 
+      border-radius: 6px;
+      border: 1px solid #444;
+      background-color: #222;
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+    }
+    select:focus {
+      border-color: #7b61ff;
+    }
+    button { 
+      width: 100%; 
+      padding: 10px; 
+      background-color: #7b61ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    button:hover {
+      background-color: #927cff;
+    }
+    button:active {
+      background-color: #634dd1;
+    }
+  </style>
+</head>
+<body>
+  <h3>Subtitle Font Changer</h3>
+  
+  <div class="form-group">
+    <label for="fontSelect">Choose a font:</label>
+    <select id="fontSelect">
+      <option value="Arial, sans-serif">Arial</option>
+      <option value="'Courier New', Courier, monospace">Courier New</option>
+      <option value="'Comic Sans MS', cursive, sans-serif">Comic Sans</option>
+      <option value="Georgia, serif">Georgia</option>
+      <option value="Impact, fantasy">Impact</option>
+      <option value="'Times New Roman', Times, serif">Times New Roman</option>
+      <option value="Verdana, sans-serif">Verdana</option>
+      <option value="'Trebuchet MS', sans-serif">Trebuchet MS</option>
+      <option value="Tahoma, Geneva, sans-serif">Tahoma</option>
+      <option value="'Lucida Console', Monaco, monospace">Lucida Console</option>
+    </select>
+  </div>
+
+  <button id="applyBtn">Apply Font</button>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "HBO Subtitle Font Switcher",
+  "version": "1.0",
+  "description": "Change the font of HBO Max (and Max) subtitles easily from a dropdown.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.max.com/*",
+        "*://*.hbomax.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "*://*.max.com/*",
+    "*://*.hbomax.com/*"
+  ]
+}
